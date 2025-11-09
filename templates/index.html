@@ -1,0 +1,62 @@
+<!-- templates/index.html -->
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>ASL → Text (demo)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🤟 ASL → Text (word-level)</h1>
+
+      <section class="card">
+        <h2>Upload a video</h2>
+        <form id="uploadForm">
+          <input
+            type="file"
+            id="videoFile"
+            name="file"
+            accept="video/*"
+            required
+          />
+          <button type="submit">Predict</button>
+        </form>
+
+        <div id="predBox" style="display: none; margin-top: 12px">
+          <table id="predTable"></table>
+          <div class="feedback">
+            <label>Was this wrong? Provide the correct label:</label>
+            <input type="text" id="correctLabel" placeholder="e.g. hello" />
+            <button id="sendFeedback">Send feedback</button>
+          </div>
+          <p id="uploadResult" class="result"></p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Record from webcam</h2>
+        <video id="preview" autoplay playsinline muted></video>
+        <div class="controls">
+          <button id="start">Start Camera</button>
+          <button id="rec" disabled>● Record</button>
+          <button id="stop" disabled>■ Stop</button>
+          <button id="send" disabled>Send to Predict</button>
+        </div>
+
+        <div id="predBoxLive" style="display: none; margin-top: 12px">
+          <table id="predTableLive"></table>
+          <div class="feedback">
+            <label>Wrong? Correct label:</label>
+            <input type="text" id="correctLabelLive" placeholder="e.g. hello" />
+            <button id="sendFeedbackLive">Send feedback</button>
+          </div>
+        </div>
+        <p id="liveResult" class="result"></p>
+      </section>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

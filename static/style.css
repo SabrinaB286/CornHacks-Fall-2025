@@ -1,0 +1,65 @@
+/* static/style.css */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+
+h1 {
+    margin-bottom: 24px;
+}
+
+.card {
+    background: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 24px;
+}
+
+.controls button {
+    margin-right: 8px;
+    margin-top: 8px;
+}
+
+#preview {
+    width: 100%;
+    max-height: 360px;
+    background: #111;
+    border-radius: 12px;
+    border: 1px solid #374151;
+}
+
+.result {
+    margin-top: 12px;
+    font-size: 1.1rem;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:disabled {
+    background: #6b7280;
+    cursor: not-allowed;
+}
+
+input[type="file"] {
+    margin-right: 12px;
+}
